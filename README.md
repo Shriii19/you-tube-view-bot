@@ -58,7 +58,7 @@ This bot is created for educational purposes only. Please use responsibly and in
    ```
 
 2. **Enter YouTube URL**
-   - Paste any YouTube video URL (e.g., `https://youtu.be/dQw4w9WgXcQ`)
+   - Paste any YouTube video URL (e.g., `you tube link`)
    - Or press Enter to use the default test video
 
 3. **Specify number of windows**
@@ -129,15 +129,15 @@ You can modify these variables in `ytbot.py`:
 ## 📊 Console Output Example
 
 ```
-Using URL: https://youtu.be/dQw4w9WgXcQ
+Using URL: you tube link
 Opening 2 browser windows
 Opening browser window 1...
-Navigating to URL: https://youtu.be/dQw4w9WgXcQ
-Current URL for window 1: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+Navigating to URL: you tube link
+Current URL for window 1: you tube link
 Clicked play button for window 1
 Opening browser window 2...
-Navigating to URL: https://youtu.be/dQw4w9WgXcQ
-Current URL for window 2: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+Navigating to URL: https:you tube link
+Current URL for window 2: you tube link
 Pressed space key for window 2
 Waiting 10 seconds before next refresh...
 ```
